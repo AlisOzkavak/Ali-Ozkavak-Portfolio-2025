@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ali Özkavak - Portfolyo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-spinner">
+            <div class="loading-circle">
+                <svg class="progress-ring" width="120" height="120">
+                    <circle class="progress-ring-circle-bg" stroke="rgba(255, 255, 255, 0.1)" stroke-width="4" fill="transparent" r="52" cx="60" cy="60"/>
+                    <circle class="progress-ring-circle" stroke="rgba(255, 255, 255, 0.8)" stroke-width="4" fill="transparent" r="52" cx="60" cy="60"/>
+                </svg>
+                <div class="progress-text">
+                    <span id="progress-percentage">0%</span>
+                </div>
+            </div>
+            <p class="loading-text">Lütfen Bekleyiniz..</p>
+        </div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div class="floating-particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-text">Portfolyo</span>
+            </div>
+            <nav class="nav">
+                <a href="#about" class="nav-link">Hakkımda</a>
+                <a href="#projects" class="nav-link">Projeler</a>
+                <a href="#contact" class="nav-link">İletişim</a>
+            </nav>
+            <div class="header-controls">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="profile-image">
+                        <img src="images/profilephoto.png" alt="Ali Tasarım">
+                    </div>
+                    
+                    <div class="about-text">
+                        <p>
+                                Görsel İletişim Tasarımı öğrencisiyim.
+                                Tasarım benim için sadece estetik değil; aynı zamanda bir anlatım dili olduğunu düşünüyorum.
+                                Logo, sosyal medya içerikleri (Post, Story, Reels), ve afiş gibi birçok alanda üretim yapıyorum.
+                                Her projemde küçük detaylara önem veririm, etkileyici veya göz alıcı tasarımlar yaparım.
+                        </p>
+                    </div>
+                    
+                    <div class="about-grid">
+                        <div class="about-card">
+                            <h3><i class="fas fa-graduation-cap"></i> Eğitim</h3>
+                            <p>Görsel İletişim Tasarım Bölümü - Sanat ve Tasarım Fakültesi</p>
+                            <div class="skill-list">
+                                <span class="skill-tag">Grafik Tasarım</span>
+                                <span class="skill-tag">Dijital İçerik Üretimi</span>
+                                <span class="skill-tag">Web Arayüz Tasarımı (UI)</span>
+                                <span class="skill-tag">Video Kurgu (Montaj)</span>
+                                <span class="skill-tag">2D Animasyon</span>
+                                <span class="skill-tag">Renk Teorisi</span>
+                            </div>
+                        </div>
+                        
+                        <div class="about-card">
+                            <h3><i class="fas fa-briefcase"></i> İş Deneyimi</h3>
+                            <p>Freelance Tasarımcı & Video Editörü</p>
+                            <div class="skill-list">
+                                <span class="skill-tag">5 Yıl Deneyim</span>
+                                <span class="skill-tag">75+ Proje</span>
+                                <span class="skill-tag">30+ Müşteri</span>
+                            </div>
+                        </div>
+                        
+                        <div class="about-card">
+                            <h3><i class="fas fa-tools"></i> Programlar</h3>
+                            <p>Adobe Creative Suite & Video Düzenleme</p>
+                            <div class="skill-list">
+                                <span class="skill-tag">Photoshop</span>
+                                <span class="skill-tag">Premiere Pro</span>
+                                <span class="skill-tag">After Effects</span>
+                                <span class="skill-tag">Blender</span>
+                                <span class="skill-tag">Figma</span>
+                                <span class="skill-tag">Illustrator</span>
+                            </div>
+                        </div>
+                        
+                        <div class="about-card">
+                            <h3><i class="fas fa-language"></i> Dil Bilgileri</h3>
+                            <p>Türkçe (Ana Dil) & İngilizce (B1 Seviye)</p>
+                            <div class="skill-list">
+                                <span class="skill-tag">Türkçe</span>
+                                <span class="skill-tag">İngilizce</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project 1 -->
+        <section class="section">
+            <div class="container">
+                <div class="section-content">
+                    <div class="section-text">
+                        <h3 class="section-subtitle">Logo Tasarımı</h3>
+                        <h2 class="section-title">Kurumsal Kimlik</h2>
+                        <p class="section-description">
+                            Modern ve etkileyici kurumsal logo tasarımı. Şirketin değerlerini 
+                            ve vizyonunu yansıtan, akılda kalıcı bir marka kimliği oluşturdum. 
+                            Vektörel tasarım sayesinde her boyutta mükemmel görünüm.
+                        </p>
+                        <div class="skill-list">
+                            <span class="skill-tag">Adobe Illustrator</span>
+                            <span class="skill-tag">Vektörel Tasarım</span>
+                            <span class="skill-tag">Marka Kimliği</span>
+                        </div>
+                    </div>
+                    <div class="section-visual" data-project="logo">
+                        <div class="project-image">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <button class="view-project-btn" onclick="openProjectModal('logo')">
+                                <i class="fas fa-eye"></i>
+                                Projeyi İncele
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project 2 -->
+        <section class="section">
+            <div class="container">
+                <div class="section-content reverse">
+                    <div class="section-text">
+                        <h3 class="section-subtitle">Video Düzenleme</h3>
+                        <h2 class="section-title">Kurumsal Video</h2>
+                        <p class="section-description">
+                            Profesyonel kurumsal tanıtım videosu. Şirketin hikayesini 
+                            etkileyici görseller ve motion graphics ile anlatan, 
+                            izleyiciyi etkileyen bir video prodüksiyonu.
+                        </p>
+                        <div class="skill-list">
+                            <span class="skill-tag">Premiere Pro</span>
+                            <span class="skill-tag">After Effects</span>
+                            <span class="skill-tag">Motion Graphics</span>
+                        </div>
+                    </div>
+                    <div class="section-visual" data-project="video">
+                        <div class="project-image">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <button class="view-project-btn" onclick="openProjectModal('video')">
+                                <i class="fas fa-play"></i>
+                                Projeyi İncele
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project 3 -->
+        <section class="section">
+            <div class="container">
+                <div class="section-content">
+                    <div class="section-text">
+                        <h3 class="section-subtitle">Afiş Tasarımı</h3>
+                        <h2 class="section-title">Etkinlik Afişi</h2>
+                        <p class="section-description">
+                            Etkileyici etkinlik afişi tasarımı. Modern tipografi ve 
+                            görsel hiyerarşi kullanarak, etkinliğin önemini vurgulayan 
+                            ve dikkat çeken bir tasarım oluşturdum.
+                        </p>
+                        <div class="skill-list">
+                            <span class="skill-tag">Adobe Photoshop</span>
+                            <span class="skill-tag">Tipografi</span>
+                            <span class="skill-tag">Görsel Hiyerarşi</span>
+                        </div>
+                    </div>
+                    <div class="section-visual" data-project="poster">
+                        <div class="project-image">
+                            <i class="fas fa-print"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <button class="view-project-btn" onclick="openProjectModal('poster')">
+                                <i class="fas fa-eye"></i>
+                                Projeyi İncele
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="contact-content">
+                    <h2 class="section-title">İletişim</h2>
+                    <p class="section-description">
+                        Projeleriniz için benimle iletişime geçebilirsiniz. 
+                        Size en uygun tasarımları birlikte bulalım.
+                    </p>
+                    
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Adınız ve Soyadınız</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Proje Türü</label>
+                                <input type="text" id="subject" name="subject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Proje Detayları</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                Mesaj Gönder
+                            </button>
+                        </form>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.behance.net/farazi-graphic/" class="social-link" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-behance"></i>
+                        <a href="https://www.instagram.com/farazi.graphic/" class="social-link" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-instagram"></i>
+                        <a href="https://www.linkedin.com/in/aliozkavak/" class="social-link" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-linkedin"></i>    
+                        </a>    
+                        </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Ali Özkavak. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Project Detail Modal -->
+    <div class="project-modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProjectModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="modalContent">
+                <!-- Modal content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html> 
